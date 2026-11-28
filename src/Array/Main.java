@@ -9,7 +9,7 @@ public class Main {
 
 
     Arrayss arr=new Arrayss();
-       int []a={15,2,83,43,95,22,3,1,100};
+       int []a={15,14,2,83,43,95,22,3,1,100};
 
 
        //Arrays.sort(a);استخدمنا الدالة حقه Arrays

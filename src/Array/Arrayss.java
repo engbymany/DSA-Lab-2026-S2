@@ -42,7 +42,7 @@ public class Arrayss {
 
     public void delete(int[] a, int index) {
         if (index < 0 || index >= a.length)
-            System.out.println("Index not found ");
+            System.out.println("Index not foundd");
         else {
             a[index] = 0;
         }
