@@ -47,6 +47,13 @@ public class Arrayss {
             a[index] = 0;
         }
     }
+    public int LinearSearch (int[]a, int svalue) {
+        for (int i = 0; i < a.length; i++) {
+            if (svalue == a[i])
+                return i;
+        }
+        return -1;
+    }
 
 
     public int binarysearch (int []a , int svalue , int findex , int lindex){
