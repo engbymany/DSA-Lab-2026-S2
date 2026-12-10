@@ -18,19 +18,41 @@ public class SinglyLinkedList<E> {
       if (isEmpty())
           tail=head;
 
-
       size++;
   }
   public E getFirst(){
       return head.getData();
 
   }
+  public E removeFirst(){
+      if (isEmpty())
+          return null;
+      E delete=head.getData();
+      head=head.getNext();
+      size--;
+      if (isEmpty())
+          tail=head;
+      return delete;
+  }
+  public void display(){
+      Node<E> temp=head;
+      while (temp!=null){
+          System.out.print(temp.getData()+"-->");
+          temp=temp.getNext();
+      }
+      System.out.println("null");
+  }
+  public void addlast (E data){
+      Node<E> newNode=new Node(data,null);
+      if(isEmpty())
+          head=newNode;
+      else
+          tail.setNext(newNode);
 
+      tail=newNode;
+      size++;
 
-
-
-
-
+  }
 
 
 

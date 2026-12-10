@@ -5,9 +5,15 @@ public class Main {
         SinglyLinkedList<String> mylist= new SinglyLinkedList<String>();
         mylist.addFirst("Eman");
         mylist.addFirst("Sara");
-        mylist.addFirst("Alzahra");
+        mylist.addFirst("Alzahra");   //    e s n
+        mylist.addlast("sajda");
+        mylist.addlast("noor");
+        mylist.removeFirst();
+        mylist.removeFirst();
+        //System.out.println("item deleted :"+mylist.removeFirst());
         System.out.println(mylist.getFirst());
-        System.out.println(mylist.size());
+        mylist.display();
+        //System.out.println(mylist.size());
 
 
 
