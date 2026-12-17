@@ -53,6 +53,27 @@ public class SinglyLinkedList<E> {
       size++;
 
   }
+  public E getLast(){
+      if (isEmpty()) return null;
+      return tail.getData();
+  }
+  public E removeLast() {
+      if (isEmpty()) return null;
+      E delete = tail.getData();
+      if (tail == head) {
+          head = null;
+          tail = head;
+      }
+      else {
+          Node<E> temp = head;
+          while (temp.getNext() != tail)
+              temp =temp.getNext();
+          temp.setNext(null);
+          tail=temp;
+  }
+      size--;
+      return delete;
+  }
 
 
 

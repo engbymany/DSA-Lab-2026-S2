@@ -10,8 +10,11 @@ public class Main {
         mylist.addlast("noor");
         mylist.removeFirst();
         mylist.removeFirst();
+        mylist.removeLast();
         //System.out.println("item deleted :"+mylist.removeFirst());
         System.out.println(mylist.getFirst());
+        System.out.println(mylist.getLast());
+
         mylist.display();
         //System.out.println(mylist.size());
 
