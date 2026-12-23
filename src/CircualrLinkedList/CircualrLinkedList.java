@@ -1,7 +1,5 @@
 package CircualrLinkedList;
 
-import SinglyLinkedList.SinglyLinkedList;
-
 public class CircualrLinkedList <E>{
     private Node<E> tail = null;
     private int size=0;
@@ -25,10 +23,10 @@ public class CircualrLinkedList <E>{
         size++;
     }
     public void addLast(E data ){
-        addLast(data);
+        addFirst(data);
         tail=tail.getNext();
     }
-    public void rotate (E data){
+    public void rotate (){
         if (tail!=null)
             tail=tail.getNext();
 
@@ -40,6 +38,44 @@ public class CircualrLinkedList <E>{
     public E getLast(){
         if (isEmpty())return null;
         return tail.getData();
+    }
+    public E removeFirst(){
+        if (isEmpty())return null;
+        E deldete=tail.getNext().getData();
+        if (tail==tail.getNext())
+            tail=null;
+        else {
+            tail.setNext(tail.getNext().getNext());
+        }
+        size--;
+        return deldete;
+    }
+    public E removeLast (){
+        if (isEmpty())return null;
+        E deldete=tail.getNext().getData();
+        if (tail==tail.getNext())
+            tail=null;
+        else {
+            Node<E> temp=tail.getNext();
+            while (temp.getNext()!=tail)
+                temp=temp.getNext();
+            temp.setNext(tail.getNext());
+            tail=temp;
+        }
+        size--;
+        return deldete;
+    }
+    public void display(){
+        if (!isEmpty()){
+            Node<E> temp=tail.getNext();
+            do{
+                System.out.print(temp.getData()+"-->");
+                temp=temp.getNext();
+
+            }while (temp!=tail.getNext());
+            System.out.println("go first"+temp.getData());
+        }
+        System.out.println("List is empty");
     }
 
 }
