@@ -60,7 +60,7 @@ public class SinglyLinkedList<E> {
   public E removeLast() {
       if (isEmpty()) return null;
       E delete = tail.getData();
-      if (tail == head) {
+      if ( tail == head) {
           head = null;
           tail = head;
       }

@@ -6,7 +6,7 @@ public class Main {
         mylist.addFirst("Eman");
         mylist.addFirst("Sara");
         mylist.addFirst("Alzahra");   //    e s n
-        mylist.addlast("sajda");
+        mylist.addlast("sajood");
         mylist.addlast("noor");
         mylist.removeFirst();
         mylist.removeFirst();
