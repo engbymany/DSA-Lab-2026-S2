@@ -6,7 +6,7 @@ public class Main {
         clist.addFirst(1);
         clist.addFirst(2);
         clist.addFirst(6);
-        clist.addLast(8);
+        clist.addLast( 8);
         clist.addLast(3);
         clist.addLast(5);
         clist.removeFirst();

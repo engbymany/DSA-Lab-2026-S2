@@ -69,7 +69,7 @@ public class CircualrLinkedList <E>{
         if (!isEmpty()){
             Node<E> temp=tail.getNext();
             do{
-                System.out.print(temp.getData()+"-->");
+                System.out.print(temp.getData()+"--->");
                 temp=temp.getNext();
 
             }while (temp!=tail.getNext());
